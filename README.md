@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/logo.svg" alt="AdminX Logo" width="80" height="80" />
+  <img src="https://adminx.vercel.app/android-chrome-512x512.png" alt="AdminX Logo" width="80" height="80" />
 </p>
 
 <h1 align="center">AdminX</h1>
@@ -86,14 +86,14 @@ AdminX/
 
 ### Tech Stack
 
-| Layer | Technology |
-|-------|------------|
-| Frontend | React 19 + Vite + TypeScript |
-| Backend | NestJS + TypeScript |
-| Styling | Tailwind CSS |
-| Database | Postgres, MySQL (via Prisma) |
-| Monorepo | Turborepo |
-| Package Manager | pnpm |
+| Layer           | Technology                   |
+| --------------- | ---------------------------- |
+| Frontend        | React 19 + Vite + TypeScript |
+| Backend         | NestJS + TypeScript          |
+| Styling         | Tailwind CSS                 |
+| Database        | Postgres, MySQL (via Prisma) |
+| Monorepo        | Turborepo                    |
+| Package Manager | pnpm                         |
 
 ## Extensions
 
@@ -101,14 +101,14 @@ AdminX follows a VS Code-like extension model. Extensions are self-contained mod
 
 ### Available Extension Categories
 
-| Category | Examples |
-|----------|----------|
-| **Authentication** | OTP, SSO, RBAC, OAuth providers |
-| **Analytics** | Mixpanel, PostHog, Amplitude, Google Analytics |
-| **Payments** | Stripe, LemonSqueezy, Razorpay |
-| **Logging** | Winston, Pino, custom loggers |
-| **Database** | Additional database adapters |
-| **UI Themes** | Dark mode, custom themes |
+| Category           | Examples                                       |
+| ------------------ | ---------------------------------------------- |
+| **Authentication** | OTP, SSO, RBAC, OAuth providers                |
+| **Analytics**      | Mixpanel, PostHog, Amplitude, Google Analytics |
+| **Payments**       | Stripe, LemonSqueezy, Razorpay                 |
+| **Logging**        | Winston, Pino, custom loggers                  |
+| **Database**       | Additional database adapters                   |
+| **UI Themes**      | Dark mode, custom themes                       |
 
 ### Creating an Extension
 

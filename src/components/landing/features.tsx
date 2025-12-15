@@ -95,7 +95,7 @@ export function Features() {
             >
               <div className="group relative h-full rounded-2xl border border-neutral-200/70 bg-gradient-to-br from-white via-white to-neutral-50 p-2 shadow-xl transition-all hover:-translate-y-1 hover:shadow-2xl dark:border-neutral-800 dark:from-neutral-900 dark:via-neutral-950 dark:to-black">
                 <div className="pointer-events-none absolute inset-0 rounded-2xl bg-gradient-to-br from-[#2C6DFF0d] via-transparent to-[#6EE7FF14] opacity-0 transition-opacity duration-300 group-hover:opacity-100 dark:from-[#2C6DFF22] dark:to-[#6EE7FF22]" />
-                <GlowingEffect spread={48} glow={false} disabled={false} proximity={72} inactiveZone={0.01} borderWidth={2} />
+                <GlowingEffect spread={48} glow={false} disabled={false} proximity={72} borderWidth={2} />
                 <div className="relative flex h-full flex-col gap-5 rounded-xl bg-white/90 p-6 backdrop-blur dark:bg-neutral-950/80">
                   <div className="flex items-center justify-between">
                     <div
